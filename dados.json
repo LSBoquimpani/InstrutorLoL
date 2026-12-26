@@ -1,0 +1,336 @@
+{
+ "listas": {
+  "cura": [
+   "Soraka",
+   "Yuumi",
+   "Sona",
+   "Nami",
+   "Aatrox",
+   "Vladimir",
+   "Sylas",
+   "DrMundo",
+   "Swain",
+   "Warwick",
+   "Briar",
+   "Fiddlesticks",
+   "Senna",
+   "Illaoi",
+   "Olaf",
+   "Trundle",
+   "Samira",
+   "Nilah",
+   "Zac",
+   "Maokai",
+   "Seraphine"
+  ],
+  "mergulho": [
+   "Akali",
+   "Akshan",
+   "Ambessa",
+   "Belveth",
+   "Briar",
+   "Camille",
+   "Diana",
+   "Ekko",
+   "Elise",
+   "Evelynn",
+   "Fizz",
+   "Hecarim",
+   "Irelia",
+   "JarvanIV",
+   "Jax",
+   "Kassadin",
+   "Katarina",
+   "Kayn",
+   "Khazix",
+   "KSante",
+   "Leblanc",
+   "LeeSin",
+   "Locke",
+   "MasterYi",
+   "Naafiri",
+   "Nocturne",
+   "Pantheon",
+   "Pyke",
+   "Qiyana",
+   "Rengar",
+   "Riven",
+   "Sylas",
+   "Talon",
+   "Vi",
+   "Viego",
+   "Volibear",
+   "MonkeyKing",
+   "XinZhao",
+   "Yasuo",
+   "Yone",
+   "Zed",
+   "Zaahen"
+  ],
+  "controle": [
+   "Malzahar",
+   "Lissandra",
+   "Leona",
+   "Nautilus",
+   "Amumu",
+   "Ashe",
+   "Morgana",
+   "Skarner",
+   "Rell",
+   "Thresh",
+   "Blitzcrank",
+   "Maokai",
+   "Sejuani",
+   "Annie",
+   "Warwick",
+   "Alistar",
+   "Rakan",
+   "Neeko",
+   "Vi",
+   "Lux",
+   "TwistedFate",
+   "Veigar",
+   "Malphite",
+   "Elise"
+  ],
+  "poke": [
+   "Xerath",
+   "Velkoz",
+   "Ziggs",
+   "Lux",
+   "Karma",
+   "Jayce",
+   "Nidalee",
+   "Zoe",
+   "Hwei",
+   "Brand",
+   "Zyra",
+   "Varus",
+   "Ezreal",
+   "Mel",
+   "Caitlyn",
+   "Seraphine"
+  ],
+  "iniciacao": [
+   "Leona",
+   "Nautilus",
+   "Amumu",
+   "Malphite",
+   "Rell",
+   "Alistar",
+   "Rakan",
+   "Sejuani",
+   "JarvanIV",
+   "Vi",
+   "Zac",
+   "Maokai",
+   "Ornn",
+   "Hecarim",
+   "Skarner",
+   "Blitzcrank",
+   "Thresh",
+   "Pyke",
+   "Sion",
+   "Lissandra",
+   "Diana",
+   "MonkeyKing",
+   "Nocturne",
+   "Gragas",
+   "Annie",
+   "Neeko"
+  ],
+  "movel": [
+   "Ezreal",
+   "Vayne",
+   "Lucian",
+   "Tristana",
+   "Kaisa",
+   "Zeri",
+   "Nilah",
+   "Samira",
+   "Corki",
+   "Xayah",
+   "Sivir",
+   "Smolder",
+   "Caitlyn",
+   "Kalista",
+   "Yasuo",
+   "Akshan"
+  ],
+  "parado": [
+   "Jinx",
+   "Ashe",
+   "Aphelios",
+   "KogMaw",
+   "Twitch",
+   "MissFortune",
+   "Jhin",
+   "Varus",
+   "Draven",
+   "Ziggs",
+   "Karthus",
+   "Senna",
+   "Veigar",
+   "Xerath",
+   "Velkoz",
+   "Swain"
+  ],
+  "antitanque": [
+   "Vayne",
+   "KogMaw",
+   "Jinx",
+   "Zeri",
+   "Kaisa",
+   "Varus",
+   "Kalista",
+   "Aphelios",
+   "Smolder"
+  ],
+  "inicia_adc": [
+   "Ashe",
+   "Varus",
+   "Jhin",
+   "Senna"
+  ],
+  "em_area": [
+   "MissFortune",
+   "Sivir",
+   "Samira",
+   "Jinx",
+   "Twitch",
+   "Karthus",
+   "Ziggs",
+   "Aphelios"
+  ]
+ },
+ "suportes_perigosos": {
+  "Blitzcrank": "Um gancho acertado costuma ser morte de atirador sem fuga",
+  "Nautilus": "Gancho e controle em sequência",
+  "Leona": "Entra e prende você na rota",
+  "Pyke": "Gancho com execução",
+  "Thresh": "Gancho e prisão na rota",
+  "Zyra": "Muito dano de longe na rota"
+ },
+ "generico": {
+  "slots": [
+   {
+    "2523": [
+     60,
+     30
+    ],
+    "3032": [
+     40,
+     20
+    ]
+   },
+   {
+    "3031": [
+     60,
+     30
+    ],
+    "3046": [
+     40,
+     20
+    ]
+   },
+   {
+    "3031": [
+     50,
+     25
+    ],
+    "3046": [
+     50,
+     25
+    ]
+   },
+   {
+    "3036": [
+     60,
+     30
+    ],
+    "3033": [
+     30,
+     15
+    ]
+   },
+   {
+    "3026": [
+     50,
+     25
+    ],
+    "3072": [
+     40,
+     20
+    ],
+    "3139": [
+     10,
+     5
+    ]
+   },
+   {
+    "3026": [
+     50,
+     25
+    ],
+    "3072": [
+     40,
+     20
+    ],
+    "3139": [
+     10,
+     5
+    ]
+   }
+  ],
+  "botas": [
+   [
+    3006,
+    90
+   ],
+   [
+    3008,
+    10
+   ]
+  ],
+  "feiticos": [
+   [
+    [
+     4,
+     21
+    ],
+    80,
+    40
+   ],
+   [
+    [
+     1,
+     4
+    ],
+    20,
+    10
+   ]
+  ],
+  "runas": [],
+  "habilidades": [],
+  "contra": {},
+  "media": 50.0,
+  "vantagem": "",
+  "iniciais": [
+   [
+    [
+     1086,
+     2003,
+     2003
+    ],
+    80
+   ],
+   [
+    [
+     1055,
+     2003
+    ],
+    20
+   ]
+  ]
+ }
+}

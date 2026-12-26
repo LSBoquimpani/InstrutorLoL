@@ -1,0 +1,84 @@
+﻿INSTRUTOR DE LOL
+
+1. INSTALE O CLAUDE CODE (uma vez só, para a análise pós-jogo)
+   Abra o PowerShell e rode:
+      irm https://claude.ai/install.ps1 | iex
+   Feche e abra o PowerShell, rode "claude" e entre com a conta da sua assinatura.
+   Sem isso, o resto funciona e a análise final sai simples.
+
+2. TESTE SEM O JOGO
+   Abra Simular.bat. No celular, no mesmo Wi-Fi, digite o endereço que aparecer.
+   Se o Windows perguntar sobre o firewall, permita também "Redes públicas" se o seu Wi-Fi estiver marcado assim.
+   No celular, toque em Começar. A simulação dura uns 2 minutos e meio.
+
+3. PARA JOGAR
+   Feche a simulação, abra Iniciar.bat e deixe a janela aberta.
+   O painel muda sozinho: ban, escolha, plano, itens e análise.
+
+SUA FUNÇÃO
+   Funciona no topo, jungle, meio, atirador e suporte. O jogo informa a sua função.
+   Na escolha às cegas ele não informa: toque na sua função no alto da tela.
+   O cartão "Sua lane" mostra o que evitar e quando atacar. Na seleção o oponente é
+   um palpite, porque o jogo esconde a função dos inimigos; na partida ele é confirmado.
+   Para mudar uma dica, edite dicas.json.
+
+ATUALIZAÇÃO E VERSÃO
+   Ao abrir o Iniciar.bat, o programa baixa sozinho a versão nova, se houver:
+      https://github.com/LSBoquimpani/InstrutorLoL
+   O config.json, as partidas e as dicas que você editou ficam como estão.
+   A versão anterior dos arquivos trocados vai para a pasta _anterior.
+   No rodapé do painel aparecem a versão do programa e o patch do LoL.
+   Para não atualizar, ponha "atualizar_sozinho": false no config.json.
+
+COUNTERS
+   Depois de marcar o campeão, o painel mostra quem costuma ganhar de você e de
+   quem você costuma ganhar. Os que estão no outro time ficam destacados.
+
+ÍCONE NO CELULAR (ANDROID)
+   Com o programa aberto no PC, abra o painel no Chrome do celular.
+   Toque nos três pontos > Adicionar à tela inicial.
+   Já tinha um atalho? Apague e crie de novo para o ícone mudar.
+   Se o ícone parar de abrir, o IP do PC mudou: reserve o IP no roteador.
+
+ABRIR COM O WINDOWS
+   Abra "Ligar inicio automatico.bat" uma vez. Para desfazer, abra o "Desligar".
+   Se mudar a pasta de lugar, ligue de novo.
+
+SE O CELULAR NÃO ABRIR O PAINEL
+   - Confira se os dois estão no mesmo Wi-Fi (não use a rede de visitantes).
+   - NordVPN: desconecte, ou permita dispositivos da rede local nas configurações.
+   - Firewall: Segurança do Windows > Firewall > Permitir um aplicativo > Python.
+
+SE A TELA DO CELULAR APAGAR
+   Desative o bloqueio automático nas configurações do celular enquanto joga.
+
+AJUSTES (config.json)
+   campeoes: seus campeões em cada função, do preferido ao último, sem espaço.
+      Exemplo: "suporte": ["Leona", "Lulu"]
+      Função vazia: o programa sugere os mais fortes do patch.
+      Qualquer campeão funciona. Se marcar um fora da lista, os dados são buscados na hora.
+   meta_farm_por_minuto: sua meta de farm. Na jungle vale um a menos; suporte usa meta de visão.
+   analise_com_claude: false desliga o uso da assinatura.
+   adaptar_durante_a_partida: false faz as opções de itens usarem só a
+      composição dos times, sem reagir ao placar.
+   modelo_claude: sonnet, opus ou haiku.
+
+REFAZER ANÁLISE
+   Se a análise com o Claude falhar, resolva o problema e abra "Refazer analise.bat".
+   Ela vale para a última partida gravada. Feche o Iniciar.bat antes.
+
+DADOS
+   As partidas ficam em partidas/reais, sem nome de jogadores.
+   Para a análise, o resumo da partida é enviado ao Claude.
+   Itens, runas e feitiços: arquivos públicos da Riot. Builds e confrontos: OP.GG.
+   O programa confere se há patch novo a cada 3 horas e renova as builds uma vez
+   por dia, fora de partida. Sem internet, usa os últimos dados salvos e avisa.
+   O painel mostra o patch e quantas partidas há na amostra.
+   Os ajustes por time inimigo e placar são regras do programa (regras.py).
+
+REGRAS DA RIOT
+   O programa só lê dados do cliente em seu PC e mostra opções. Não lê a memória
+   do jogo, não clica por você e não controla recargas do inimigo.
+   Ele não foi registrado nem aprovado pela Riot. As opções de itens que reagem ao
+   placar são a parte mais sensível: a Riot não aprova apps que decidam pelo jogador.
+   Para ser mais conservador, use adaptar_durante_a_partida: false.

@@ -1,0 +1,686 @@
+{
+"Aatrox": [
+"a ponta do Q, que dói mais e levanta: ande para dentro ou para o lado",
+"depois que ele gastar os três Q"
+],
+"Ahri": [
+"o E (beijo): fique atrás das tropas, que bloqueiam",
+"quando o E errar, ela perde quase todo o perigo"
+],
+"Akali": [
+"troca longa com a energia dela cheia e a névoa do W pronta",
+"quando a névoa acabar ou a energia estiver baixa"
+],
+"Akshan": [
+"ficar perto de paredes, de onde ele balança com o E",
+"quando ele errar o balanço e cair perto de você"
+],
+"Alistar": [
+"o combo W e Q: fique longe de paredes e do alcance do W",
+"depois do W e Q, ele fica sem ameaça por vários segundos"
+],
+"Ambessa": [
+"brigar enquanto ela avança a cada habilidade",
+"quando ela parar de avançar e estiver sem energia"
+],
+"Amumu": [
+"as faixas do Q: fique atrás das tropas",
+"antes do nível 6, ou quando ele errar os dois Q"
+],
+"Anivia": [
+"o Q que atordoa, porque o E dói em dobro logo depois",
+"quando o Q errar e o ovo dela estiver em recarga"
+],
+"Annie": [
+"chegar perto quando o atordoamento dela estiver carregado (anel em volta dela)",
+"logo depois que ela gastar o atordoamento"
+],
+"Aphelios": [
+"troca longa com a arma vermelha ou a branca dele",
+"ele não tem fuga: force quando você tiver controle ou suporte por perto"
+],
+"Ashe": [
+"andar em linha reta com a flecha do R pronta",
+"ela não tem fuga: quem alcança ganha a troca"
+],
+"AurelionSol": [
+"ficar parado no fogo do Q e deixá-lo acumular poeira de graça",
+"nos primeiros níveis, ele é fraco e quase não foge"
+],
+"Aurora": [
+"a volta do Q, que dói mais quando atravessa você",
+"quando ela gastar o E para saltar"
+],
+"Azir": [
+"farmar perto dos soldados dele",
+"quando os soldados estiverem longe e o E em recarga"
+],
+"Bard": [
+"ficar alinhado com parede ou outro inimigo: o Q atordoa",
+"quando ele sair para pegar sinos, a rota fica em vantagem"
+],
+"Belveth": [
+"lutar com ela acumulando ataques em luta longa",
+"antes do nível 6 e quando os avanços do Q estiverem gastos"
+],
+"Blitzcrank": [
+"o gancho do Q: fique sempre atrás das tropas",
+"os segundos depois do gancho errado são seus"
+],
+"Brand": [
+"ficar junto de aliados e tomar o E antes do Q, que então atordoa",
+"ele não tem fuga e é frágil"
+],
+"Braum": [
+"tomar o Q e deixar os aliados dele completarem os 4 golpes",
+"quando o escudo do E baixar"
+],
+"Briar": [
+"lutar sozinho quando ela entra em frenesi com o W",
+"segure o controle para o frenesi: ela não consegue recuar"
+],
+"Caitlyn": [
+"o tiro na cabeça carregado e as armadilhas do W",
+"quando ela gastar o E, a única fuga dela"
+],
+"Camille": [
+"o E preso na parede: afaste-se das paredes da rota",
+"depois que o E errar, e antes do segundo Q carregar"
+],
+"Cassiopeia": [
+"ficar envenenado: é o veneno que faz o E dela doer",
+"quando ela errar o Q"
+],
+"Chogath": [
+"o Q que levanta: mude de direção sempre",
+"quando o Q e o silêncio do W estiverem em recarga"
+],
+"Corki": [
+"ficar na área do Q e na frente do E",
+"quando ele usar o W para atacar, não sobra fuga"
+],
+"Darius": [
+"troca longa: com 5 marcas de sangramento ele fica muito forte",
+"depois que o puxão do E errar ou o Q for gasto"
+],
+"Diana": [
+"a lua do Q: marcado, você toma o avanço do E de novo",
+"quando o Q errar, ela não consegue trocar bem"
+],
+"Draven": [
+"disputar de frente quando ele tem machados girando",
+"ataque quando ele andar para pegar o machado, o lugar já está marcado"
+],
+"DrMundo": [
+"gastar tudo com a proteção passiva dele ativa",
+"no começo da partida, antes dos itens de vida"
+],
+"Ekko": [
+"a cúpula do W e o terceiro golpe, que acelera ele",
+"quando ele gastar o avanço do E"
+],
+"Elise": [
+"o casulo do E: fique atrás das tropas",
+"quando o casulo errar; ela enfraquece com o tempo"
+],
+"Evelynn": [
+"ficar marcado pelo W por muito tempo: afaste-se ou saia",
+"antes do nível 6, ela ainda não fica invisível"
+],
+"Ezreal": [
+"ficar na frente das tropas, sem nada para bloquear o Q",
+"quando ele gastar o E, a única fuga dele"
+],
+"Fiddlesticks": [
+"áreas sem visão: o R dele vem do escuro",
+"cancele o W dele com qualquer controle"
+],
+"Fiora": [
+"deixar os pontos fracos expostos virados para ela",
+"depois do W dela; segure seu controle até ela gastar"
+],
+"Fizz": [
+"gastar a habilidade importante antes do E dele, que o deixa intocável",
+"quando o E estiver em recarga"
+],
+"Galio": [
+"juntar-se com aliados perto do W dele, que provoca",
+"quando o E dele, que levanta, errar"
+],
+"Gangplank": [
+"ficar perto dos barris: destrua quando sobrar um ponto de vida",
+"quando ele estiver sem barris ou sem a laranja do W"
+],
+"Garen": [
+"ser silenciado pelo Q e ficar no giro do E",
+"bata de longe para impedir a cura da passiva dele"
+],
+"Gnar": [
+"lutar perto de paredes quando ele estiver para virar Mega",
+"quando ele voltar a ser Mini e tiver gastado o pulo"
+],
+"Gragas": [
+"o E, que atravessa a rota e atordoa",
+"quando o E for gasto ou bater numa tropa"
+],
+"Graves": [
+"ficar perto: os tiros dele doem mais à queima-roupa",
+"quando ele estiver recarregando os dois tiros"
+],
+"Gwen": [
+"troca longa e ficar no centro das tesouras do Q",
+"quando ela estiver sem cargas do Q e sem a névoa do W"
+],
+"Hecarim": [
+"luta longa com ele rodando o Q perto",
+"quando o E acelerado já tiver sido usado"
+],
+"Heimerdinger": [
+"entrar na área das torretas",
+"quando a granada do E errar; destrua as torretas aos poucos"
+],
+"Hwei": [
+"andar em linha reta: ele tem habilidade de longe para tudo",
+"quando o medo e a prisão do E forem gastos"
+],
+"Illaoi": [
+"ficar perto dos tentáculos e deixar o E puxar seu espírito",
+"quando o E errar; destrua os tentáculos soltos"
+],
+"Irelia": [
+"tropas com pouca vida perto de você: ela pula por elas",
+"antes de ela juntar 4 acúmulos da passiva"
+],
+"Ivern": [
+"deixar os arbustos dele esconderem a entrada do time",
+"invada quando ele não tiver escudo; sozinho ele luta mal"
+],
+"Janna": [
+"o tornado carregado do Q",
+"quando ela gastar o Q e o R de defesa"
+],
+"JarvanIV": [
+"o combo da bandeira com a lança",
+"quando ele gastar o E e o Q, não sobra como entrar"
+],
+"Jax": [
+"atacar enquanto o contra-ataque do E gira",
+"logo depois que o E acabar"
+],
+"Jayce": [
+"o Q que passa pelo portão: saia da linha",
+"quando ele estiver no martelo e com o empurrão gasto"
+],
+"Jhin": [
+"o quarto tiro e ser preso pelo W depois de levar dano",
+"quando ele estiver recarregando depois do quarto tiro"
+],
+"Jinx": [
+"as armadilhas do E e ficar agrupado contra os foguetes",
+"ela não tem fuga: entre quando o E for gasto"
+],
+"Kaisa": [
+"juntar 5 acúmulos dela com troca longa",
+"no começo, com trocas curtas de longe"
+],
+"Kalista": [
+"luta longa: as lanças acumulam e o E arranca todas",
+"depois do E dela, ou com lentidão, que atrapalha os pulos"
+],
+"Karma": [
+"o Q fortalecido pelo R, que explode em área",
+"quando ela gastar o Q; o W se quebra com distância"
+],
+"Karthus": [
+"ficar parado: o Q dele em alvo sozinho dói em dobro",
+"ele não tem fuga, mas saia de perto quando ele morrer"
+],
+"Kassadin": [
+"deixá-lo farmar de graça até o nível 6",
+"antes do nível 6, é a hora mais fraca dele"
+],
+"Katarina": [
+"lutar perto das adagas no chão",
+"segure um controle para o R dela, que é cancelado"
+],
+"Kayle": [
+"deixá-la crescer sem pressão até os níveis 11 e 16",
+"antes do nível 6, ela é muito fraca"
+],
+"Kayn": [
+"deixá-lo escolher a forma com dano fácil em vocês",
+"antes da transformação, no começo da partida"
+],
+"Kennen": [
+"tomar três habilidades seguidas: a terceira atordoa",
+"quando ele usar o E para entrar"
+],
+"Khazix": [
+"ficar isolado, longe de tropas e aliados",
+"quando ele estiver perto de um grupo, o dano cai muito"
+],
+"Kindred": [
+"dar as marcas dela nos acampamentos",
+"invada quando ela tentar uma marca sem visão"
+],
+"Kled": [
+"o puxão do Q, que prende depois de um tempo",
+"quando ele cair da montaria, antes de juntar coragem"
+],
+"KogMaw": [
+"luta longa com o W dele ativo",
+"ele não tem fuga: entre quando o W acabar"
+],
+"KSante": [
+"o terceiro Q, que puxa",
+"quando ele gastar o W; na forma do R ele fica menos resistente"
+],
+"Leblanc": [
+"a corrente do E: afaste-se antes de ela prender",
+"quando o W dela for gasto, ela não consegue voltar"
+],
+"LeeSin": [
+"o Q: fique atrás das tropas",
+"depois que o Q errar e o W de fuga for gasto"
+],
+"Leona": [
+"o E, que a leva até você, seguido do atordoamento do Q",
+"quando o E errar, ela fica exposta"
+],
+"Lillia": [
+"tomar o Q em volta dela várias vezes: ela só acelera",
+"quando ela perder os acúmulos de velocidade"
+],
+"Lissandra": [
+"o E, usado para entrar e prender com o W",
+"quando o E for gasto, ela não tem outra fuga"
+],
+"Lucian": [
+"trocas curtas: ele descarrega tudo com os dois tiros da passiva",
+"quando ele gastar o avanço do E"
+],
+"Lulu": [
+"entrar com o W dela pronto, que transforma você em bicho",
+"depois que ela gastar o W"
+],
+"Lux": [
+"o Q, que prende até dois alvos",
+"quando o Q errar; ela é frágil e sem fuga"
+],
+"Malphite": [
+"trocar à toa com o Q dele, e ficar agrupado depois do nível 6",
+"antes do nível 6, desgaste o escudo da passiva"
+],
+"Malzahar": [
+"deixar o E pular das tropas que morrem para você",
+"quebre o escudo da passiva antes de usar algo importante"
+],
+"Maokai": [
+"as mudas nos arbustos e o W, que prende",
+"quando o W for gasto"
+],
+"MasterYi": [
+"gastar controle durante o Q, quando ele não é alvo",
+"assim que ele sair do Q, com controle"
+],
+"Mel": [
+"usar projétil importante com o W dela pronto, que devolve",
+"quando o W for gasto ou o E errar"
+],
+"Milio": [
+"troca curta com os escudos e a cura prontos",
+"ele luta mal sozinho: pressione quando estiver longe do aliado"
+],
+"MissFortune": [
+"ficar atrás de uma tropa quase morta: o Q ricocheteia",
+"ela não tem avanço, e qualquer controle cancela o R"
+],
+"MonkeyKing": [
+"gastar tudo no clone do W",
+"quando o E for gasto e ele não conseguir voltar"
+],
+"Mordekaiser": [
+"o Q em alvo sozinho e o puxão do E",
+"quando o E errar, ele não alcança você"
+],
+"Morgana": [
+"o Q, uma prisão longa: fique atrás das tropas",
+"quando o Q errar; espere o escudo do E acabar"
+],
+"Naafiri": [
+"a entrada do W com a matilha inteira",
+"quando os cães estiverem mortos"
+],
+"Nami": [
+"a bolha do Q",
+"quando a bolha errar, ela fica sem defesa"
+],
+"Nasus": [
+"deixá-lo acumular o Q de graça",
+"nos primeiros níveis; congele a rota longe da torre dele"
+],
+"Nautilus": [
+"o gancho do Q: fique atrás das tropas",
+"quando o gancho errar; no começo ele aguenta pouco"
+],
+"Neeko": [
+"o E que atravessa tropas, porque prende por mais tempo",
+"quando o E errar"
+],
+"Nidalee": [
+"a lança do Q de longe: fique atrás das tropas",
+"quando a lança errar, a entrada dela é fraca"
+],
+"Nilah": [
+"ataques básicos com o W dela ativo: ela esquiva de todos",
+"quando o W acabar, bata de longe"
+],
+"Nocturne": [
+"o medo do E: afaste-se antes de ele completar",
+"antes do nível 6; espere o escudo do W sumir"
+],
+"Nunu": [
+"deixar a bola de neve ganhar distância",
+"quando a bola errar; interrompa o R com controle"
+],
+"Olaf": [
+"troca longa com ele com pouca vida, que bate mais rápido",
+"afaste-se do machado: sem pegar de volta, ele perde força"
+],
+"Orianna": [
+"ficar perto da bola, é dela que sai o dano",
+"quando a bola estiver longe dela"
+],
+"Ornn": [
+"ficar perto do pilar do Q com o E dele pronto",
+"quando ele gastar o E; ele demora a se mexer"
+],
+"Pantheon": [
+"trocar com a passiva dele carregada, com o W atordoando",
+"quando o escudo do E acabar; ele enfraquece com o tempo"
+],
+"Poppy": [
+"ficar perto de paredes com o E dela pronto",
+"pegue ou pise no escudo que ela joga no chão"
+],
+"Pyke": [
+"o gancho do Q e ficar com pouca vida perto do R dele",
+"quando o gancho errar; ele quase não compra vida"
+],
+"Qiyana": [
+"lutar perto de paredes, rio e arbustos",
+"quando o elemento do W for gasto"
+],
+"Quinn": [
+"ficar marcado pela águia dela",
+"quando ela gastar o salto do E"
+],
+"Rakan": [
+"o W, que levanta quem está junto",
+"quando o W for gasto, ele fica exposto"
+],
+"Rammus": [
+"bater nele com ataque básico com o W ativo",
+"quando o rolamento do Q for bloqueado ou gasto"
+],
+"RekSai": [
+"ficar parado perto dela quando está enterrada",
+"quando ela sair do chão e gastar a mordida do E"
+],
+"Rell": [
+"o pulo do W, que derruba quem está junto",
+"quando ela estiver a pé, ela fica lenta"
+],
+"Renata": [
+"o aperto do Q, que prende e arremessa",
+"quando o Q errar"
+],
+"Renekton": [
+"trocar com a fúria dele cheia (acima de 50)",
+"quando a fúria estiver baixa e os dois avanços gastos"
+],
+"Rengar": [
+"ficar perto de arbustos",
+"em campo aberto, onde ele não consegue pular"
+],
+"Riven": [
+"o terceiro Q, que levanta, seguido do atordoamento do W",
+"quando os três Q e o E estiverem gastos"
+],
+"Rumble": [
+"ficar no lança-chamas do Q",
+"quando ele superaquecer, ele não usa habilidades"
+],
+"Ryze": [
+"ser marcado pelo E antes do W, que então prende",
+"bata de longe: o alcance dele é curto"
+],
+"Samira": [
+"luta longa e agrupada, que enche a nota dela para o R",
+"segure o controle para o R; o W dela destrói projéteis"
+],
+"Sejuani": [
+"os 4 golpes que congelam",
+"quando o avanço do Q for gasto"
+],
+"Senna": [
+"ficar parado: ela junta almas batendo de longe",
+"ela não tem fuga e é frágil: entre nela"
+],
+"Seraphine": [
+"a segunda habilidade seguida, que sai em dobro",
+"ela não tem fuga"
+],
+"Sett": [
+"o centro do W depois de bater muito nele",
+"saia para o lado no W: sem ele, o dano cai muito"
+],
+"Shaco": [
+"as caixas do W e virar as costas para ele",
+"quando ele gastar o Q, a única fuga"
+],
+"Shen": [
+"entrar na área da espada, onde ele bloqueia ataques",
+"quando a provocação do E errar; avise o time no nível 6"
+],
+"Shyvana": [
+"luta longa com ela batendo de perto",
+"antes do nível 6, ela quase não tem como entrar"
+],
+"Singed": [
+"correr atrás dele pelo veneno",
+"espere ele gastar o arremesso do E"
+],
+"Sion": [
+"o Q carregado: saia da área ou interrompa",
+"quando o Q errar, ele demora a se defender"
+],
+"Sivir": [
+"usar controle com o escudo do E dela pronto",
+"depois que o escudo do E for gasto"
+],
+"Skarner": [
+"o E, que carrega você até a parede",
+"quando o E errar"
+],
+"Smolder": [
+"deixá-lo juntar acúmulos do Q em paz",
+"no começo da partida, antes dos acúmulos"
+],
+"Sona": [
+"o terceiro golpe fortalecido, que dói ou causa lentidão",
+"ela é muito frágil: qualquer controle nela decide a troca"
+],
+"Soraka": [
+"tomar o Q dela, que devolve vida",
+"entre nela quando o silêncio do E for gasto"
+],
+"Swain": [
+"a prisão do E, que volta e puxa",
+"quando o E errar"
+],
+"Sylas": [
+"gastar um R forte à toa: ele rouba",
+"quando ele gastar os dois tempos do E"
+],
+"Syndra": [
+"as esferas no chão, que o E empurra e atordoa",
+"quando o E for gasto, ela não se defende"
+],
+"TahmKench": [
+"tomar três golpes: aí o Q atordoa",
+"quando o Q errar; saia do círculo do W"
+],
+"Taliyah": [
+"usar avanço em cima do E dela",
+"quando o W, que empurra, errar"
+],
+"Talon": [
+"tomar três marcas da passiva, que causam sangramento",
+"empurre a rota cedo, ele sai para outras rotas"
+],
+"Taric": [
+"a linha do E, que atordoa depois de um instante",
+"saia para o lado no E: sem ele, ele não ameaça"
+],
+"Teemo": [
+"bater com ataque básico enquanto estiver cego",
+"quando a cegueira do Q acabar; leve lente contra os cogumelos"
+],
+"Thresh": [
+"o gancho do Q e entrar no alcance do E",
+"quando o gancho errar"
+],
+"Tristana": [
+"troca longa com a bomba do E em você",
+"quando ela usar o pulo do W para atacar"
+],
+"Trundle": [
+"brigar corpo a corpo depois do Q, que rouba seu dano",
+"de longe, ou fora do gelo do W dele"
+],
+"Tryndamere": [
+"troca longa com a fúria dele cheia",
+"segure o controle para quando o R dele acabar"
+],
+"TwistedFate": [
+"chegar perto com a carta dourada na mão dele",
+"quando ele gastar a carta; avise o time no nível 6"
+],
+"Twitch": [
+"deixá-lo acumular veneno e usar o E",
+"quando ele aparecer sem o W; fique de olho quando sumir"
+],
+"Udyr": [
+"perseguir com ele acelerado e pronto para atordoar",
+"de longe: ele precisa encostar em você"
+],
+"Urgot": [
+"o E, que joga você para trás",
+"quando o E errar; no nível 6, saia com mais de um quarto da vida"
+],
+"Varus": [
+"o Q carregado: ande de lado",
+"ele não tem fuga: entre quando o Q for gasto"
+],
+"Vayne": [
+"ficar perto de paredes, onde o E atordoa",
+"no começo e de longe: ela tem alcance curto"
+],
+"Veigar": [
+"a jaula do E: pare no meio, não encoste na borda",
+"quando a jaula for gasta, ele fica indefeso"
+],
+"Velkoz": [
+"ficar parado: três golpes dele causam dano verdadeiro",
+"ele não tem fuga: entre depois que o E errar"
+],
+"Vex": [
+"usar avanço com o medo da passiva dela pronto",
+"quando ela gastar o medo"
+],
+"Vi": [
+"o Q carregado: saia da linha ou interrompa",
+"quando o Q errar"
+],
+"Viego": [
+"deixar aliados morrerem perto dele: ele toma o corpo",
+"quando o W, que atordoa, errar"
+],
+"Viktor": [
+"a linha do raio do E",
+"quando ele estiver sem o campo do W para se proteger"
+],
+"Vladimir": [
+"tomar o Q fortalecido (barra vermelha cheia)",
+"logo depois da poça do W, que demora a voltar"
+],
+"Volibear": [
+"a segunda mordida do W, que cura ele",
+"quando o atordoamento do Q for gasto"
+],
+"Warwick": [
+"ficar com pouca vida: ele corre atrás de você",
+"com a vida cheia, no começo, sem lutar até o fim"
+],
+"Xayah": [
+"ficar na linha das penas no chão: o E puxa e prende",
+"quando ela gastar o E"
+],
+"Xerath": [
+"andar em linha reta: ele acerta tudo de longe",
+"chegue perto: ele não tem fuga além do E"
+],
+"XinZhao": [
+"o terceiro golpe do Q, que levanta",
+"quando o E for gasto; no começo ele é mais forte que a maioria"
+],
+"Yasuo": [
+"gastar projétil na parede de vento e ficar perto das tropas",
+"quando o terceiro Q for gasto; quebre o escudo antes"
+],
+"Yone": [
+"o terceiro Q, que levanta",
+"quando ele estiver para voltar do E: o lugar já está marcado"
+],
+"Yorick": [
+"a parede do W com os carniçais prontos",
+"mate os carniçais e saia da parede"
+],
+"Yunara": [
+"luta longa com ela batendo em vários de vocês",
+"quando o R dela não estiver ativo"
+],
+"Yuumi": [
+"brigar com quem ela acompanha enquanto a cura está pronta",
+"quando ela descer para atacar, ela é muito frágil"
+],
+"Zac": [
+"o salto do E, que vem de fora da tela",
+"pise nos pedaços dele para impedir a cura"
+],
+"Zed": [
+"trocar com as sombras do W dele prontas",
+"quando o W for gasto, ele perde dano e fuga"
+],
+"Zeri": [
+"troca longa com ela carregada",
+"quando ela gastar o avanço do E"
+],
+"Ziggs": [
+"agrupar-se perto das bombas",
+"quando ele gastar o W, que o afasta"
+],
+"Zilean": [
+"tomar duas bombas seguidas: atordoa",
+"quando ele gastar o W, que renova as bombas"
+],
+"Zoe": [
+"a bolha do E, que adormece: fique atrás das tropas",
+"quando a bolha errar"
+],
+"Zyra": [
+"ficar perto das plantas e das sementes",
+"quando a prisão do E errar; ela é muito frágil"
+]
+}

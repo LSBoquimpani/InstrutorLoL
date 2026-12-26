@@ -1,0 +1,7 @@
+config.json
+partidas/
+cache_*.json
+selecao.log
+_anterior/
+__pycache__/
+*.novo

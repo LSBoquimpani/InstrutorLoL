@@ -1,0 +1,20 @@
+{
+ "versao": "2.1",
+ "data": "2026-12-26",
+ "arquivos": {
+  "analise.py": "825c04132dd0db37b10bc7b4f1d63ae1c54b3ac518fe9e9a65bf1d8702a5e19f",
+  "atualizar.py": "45b3621e222ee9e8eee9bc7d19c0afbe65abd540df14bcba3afca675065ab013",
+  "catalogo.py": "d718f2d5f4e05b4253ea3ecf6cf08f7b0ae21e2aa213a5f0523c061023f2af71",
+  "instrutor.py": "88fcc5df223143c062492116a0b221bd2616f2b53019f33a5ba1b087b3ffdbd0",
+  "opgg.py": "8a4475c6621ad780a6ff2b2240fba44f3867cd68467c7d00ef3338649caa028d",
+  "regras.py": "448531c8d1f67ce42f4a43bfc8f8301c0db13e162a3567156a451e284de7b7f7",
+  "simulador.py": "3315707c1df70599843cd7bb9aa8f36d6e0543f916843ef3226acb5ca739c242",
+  "painel.html": "f8edaf97ffbdd528d2bd6aa2ae9a32387ec4a6ecaf7220717f69d3f8c11d17e6",
+  "dados.json": "9cb153d7510a7a2e30468c81e5dd1641b64aedbb3b4fde4ca4a5b5e68760f3af",
+  "dicas.json": "5db86aad8d2e8c24a8f22f648a9e003dfc1fdb27ae3ac9bb18b078cc2f2d996c",
+  "reserva.json": "0bd739d8a815e3a4f2076746eaa391caf063052d14ec889257114191d4d3b5f3",
+  "icone-192.png": "1b71d4d26ef6c92dbe20c6cc75f4b2abe5375dd3bf57d705f295b92aa93f67a1",
+  "icone-512.png": "6e0682d254ee3707d142b0060b6bb395e26703622b843b42ed35c4b6378eb9f0",
+  "LEIA-ME.txt": "35d3719a3fa5cef291500e403aedd21cc127336ca800142cfbc62d6b79d39e98"
+ }
+}
